@@ -1,0 +1,101 @@
+@import url("https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --radius: 0.75rem;
+
+    /* Base tokens */
+    --background: 0.97 0.01 80;
+    --foreground: 0.18 0.03 30;
+    --card: 1 0 0;
+    --card-foreground: 0.18 0.03 30;
+    --popover: 1 0 0;
+    --popover-foreground: 0.18 0.03 30;
+    --primary: 0.68 0.22 45;
+    --primary-foreground: 1 0 0;
+    --secondary: 0.95 0.02 70;
+    --secondary-foreground: 0.3 0.05 40;
+    --muted: 0.93 0.01 70;
+    --muted-foreground: 0.52 0.03 40;
+    --accent: 0.95 0.03 65;
+    --accent-foreground: 0.3 0.05 40;
+    --destructive: 0.54 0.23 27;
+    --destructive-foreground: 1 0 0;
+    --border: 0.91 0.01 70;
+    --input: 0.91 0.01 70;
+    --ring: 0.68 0.22 45;
+    --chart-1: 0.54 0.22 260;
+    --chart-2: 0.73 0.19 65;
+    --chart-3: 0.6 0.25 340;
+    --chart-4: 0.7 0.22 45;
+    --chart-5: 0.54 0.23 27;
+    --sidebar: 1 0 0;
+    --sidebar-foreground: 0.18 0.03 30;
+    --sidebar-primary: 0.68 0.22 45;
+    --sidebar-primary-foreground: 1 0 0;
+    --sidebar-accent: 0.95 0.02 70;
+    --sidebar-accent-foreground: 0.3 0.05 40;
+    --sidebar-border: 0.91 0.01 70;
+    --sidebar-ring: 0.68 0.22 45;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: "Plus Jakarta Sans", sans-serif;
+  }
+}
+
+@layer utilities {
+  .brand-gradient {
+    background: linear-gradient(135deg, oklch(0.7 0.22 45), oklch(0.52 0.24 27));
+  }
+
+  .platform-flipkart {
+    background-color: #2874f0;
+    color: white;
+  }
+
+  .platform-amazon {
+    background-color: #ff9900;
+    color: white;
+  }
+
+  .platform-meesho {
+    background-color: #f43397;
+    color: white;
+  }
+
+  .text-platform-flipkart {
+    color: #2874f0;
+  }
+  .text-platform-amazon {
+    color: #ff9900;
+  }
+  .text-platform-meesho {
+    color: #f43397;
+  }
+  .border-platform-flipkart {
+    border-color: #2874f0;
+  }
+  .border-platform-amazon {
+    border-color: #ff9900;
+  }
+  .border-platform-meesho {
+    border-color: #f43397;
+  }
+
+  .line-clamp-2 {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+}
